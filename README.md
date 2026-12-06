@@ -1,5 +1,14 @@
 # thurbox-auto-continue
 
+> [!WARNING]
+> **Archived.** thurbox v3 removed what this extension runs on: `thurbox-cli
+> automation`, `thurbox-cli session` and the heartbeat that fired its one-shot
+> ([Thurbeen/thurbox#1795](https://github.com/Thurbeen/thurbox/pull/1795)). It
+> works only on thurbox 2.x. Nothing in v3 replaces it one for one: sessions are
+> Fleet Tasks, and Fleet pauses an idle Task and resumes it on its next message
+> ([Thurbeen/thurbox#1800](https://github.com/Thurbeen/thurbox/pull/1800)). See
+> [Migrating to thurbox v3](https://github.com/Thurbeen/thurbox/blob/main/docs/migrating-to-v3.md).
+
 Auto-continue for Claude sessions in [Thurbox](https://github.com/Thurbeen/thurbox).
 
 When a Claude Code session hits its usage limit, this extension waits until the
